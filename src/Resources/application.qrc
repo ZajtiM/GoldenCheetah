@@ -246,5 +246,9 @@
         <file>images/devices/imagic.png</file>
         <file>data/powerprofile.csv</file>
         <file>data/powerprofilewpk.csv</file>
+        <file>images/breeze/dark/closeHUD.svg</file>
+        <file>images/breeze/dark/openHUD.svg</file>
+        <file>images/breeze/light/closeHUD.svg</file>
+        <file>images/breeze/light/openHUD.svg</file>
     </qresource>
 </RCC>
